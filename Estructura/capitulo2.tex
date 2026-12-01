@@ -2,7 +2,7 @@
 
 \section{Identificación del Problema Técnico de la Empresa}
 
-\subsection{Problema Local de la Empresa}
+\subsection{Problemática Local}
 
 En J\&P Periféricos S.A.C., el Área de Soporte Técnico atiende incidencias, pedidos de asistencia y mantenimientos de equipos informáticos de empresas clientes con distintas sedes y sucursales. A partir de lo conversado con la Gerencia General y la Jefatura de Soporte Técnico y TI, junto con la revisión de los registros operativos del área, se observan problemas diarios que afectan el orden y la oportunidad de la atención. En primer lugar, se presenta una \textit{Desorganización y falta de trazabilidad en las solicitudes por llamadas y WhatsApp}, ya que los clientes corporativos envían requerimientos por llamadas telefónicas y chats de mensajería sin un formato único ni clasificación previa, las solicitudes quedan sueltas en los teléfonos o chats del personal técnico, sin registro formal, lo que en la práctica dificulta fijar prioridades, provoca atenciones duplicadas y hace difícil saber en qué estado se encuentra cada caso. Asimismo, se evidencia la \textit{Falta de un historial centralizado de mantenimientos y expedientes por equipo (uso de Excel dispersos)}, debido a que el control del parque informático se lleva de forma parcial mediante hojas de cálculo separadas y desactualizadas, sin un criterio uniforme por empresa cliente, sucursal y trabajador, se afecta el orden de la información y la agilidad del soporte. De igual modo, ocurren \textit{Cruces de agenda y retrasos en visitas técnicas presenciales}, puesto que coordinar salidas a campo y asignar técnicos depende de la comunicación del día y de lo que recuerde el personal, esto genera choques de horario y traslados innecesarios que restan puntualidad al servicio in-situ, y sin una agenda compartida de disponibilidad ni orden por ubicación de las sucursales, se pierden horas entre traslados y reprogramaciones. Por otra parte, existe una \textit{Ausencia de indicadores de gestión (KPIs) y reportes consolidados}, dado que no existe un seguimiento centralizado del ciclo de vida de los tickets ni métricas formales para evaluar el desempeño del área. Sin indicadores como MTTA, MTTR, FCR y CSAT, resulta difícil detectar cuellos de botella o respaldar decisiones con cifras reales. Finalmente, se observa \textit{Dificultad para verificar los límites de servicio acordados (SLA)}, ya que revisar si un plan está vigente, cuántos equipos cubre o cuál es el tiempo máximo comprometido se hace de forma manual y fragmentada, esta falta de control automatizado complica priorizar casos críticos, puede llevar a atender equipos fuera de cobertura y pone en riesgo el cumplimiento de los SLA pactados con cada cliente.
 
@@ -26,7 +26,7 @@ A partir del levantamiento en el área y del diagnóstico de Pareto, las causas 
  \item \textit{Carencia de indicadores de rendimiento (KPIs) para evaluar el tiempo de respuesta:} Sin un sistema que centralice las reglas del proceso y calcule métricas de forma continua, no se puede monitorear con precisión los tiempos de atención ni el nivel de servicio.
 \end{itemize}
 
-\subsection{Problema Nacional}
+\subsection{Problemática Nacional}
 A nivel nacional, el ecosistema empresarial peruano está conformado de manera predominante por las Micro, Pequeñas y Medianas Empresas (Mipymes), las cuales constituyen el 99,3\,\% del tejido empresarial formal y concentran el 89,1\,\% del empleo privado formal (Ministerio de la Producción [PRODUCE], 2025). A pesar de este rol estructural en la economía, gran parte de estas organizaciones presenta un rezago en su madurez tecnológica y digital; operan bajo esquemas empíricos y continúan dependiendo de canales informales de comunicación (como mensajería instantánea) y registros manuales o hojas de cálculo desactualizadas para gestionar sus actividades cotidianas (PRODUCE, 2025). Esta falta de estandarización limita su capacidad operativa y se ve reflejada directamente en el sector tecnológico y de servicios informáticos como en la empresa J\&P Periféricos S.A.C., donde la ausencia de plataformas de gestión centralizadas impide un adecuado control de incidentes y del inventario de activos TI.
 
 Esta problemática refleja una constante preocupante en el sector tecnológico y de servicios informáticos en el Perú. De acuerdo con Altamira (2026), el proceso acelerado de transformación digital en las micro, pequeñas y medianas empresas (PyMEs) tradicionales exige la migración inmediata de sus flujos operativos hacia plataformas de gestión centralizadas para mantener su competitividad en el mercado nacional. No obstante, un gran porcentaje de organizaciones dedicadas al soporte técnico continúa operando mediante esquemas empíricos y no estructurados, apoyados de forma precaria en aplicaciones de mensajería instantánea y registros manuales (Fiberlux Corp, 2025). Esta falta de estandarización limita la capacidad organizativa de las empresas para escalar sus operaciones, controlar adecuadamente los contratos de servicio y brindar una respuesta oportuna frente a incidentes críticos (Vargas, 2026).
@@ -37,7 +37,7 @@ En este contexto de aceleración digital, la adopción de herramientas tecnológ
 
 Aunado a lo anterior, las deficiencias en la gestión de servicios y el tiempo de inactividad operativo generan pérdidas financieras críticas en el tejido empresarial del país. De acuerdo con un informe especializado publicado por Redacción PQS (2025), el 40\,\% de las organizaciones peruanas estima pérdidas anuales que oscilan entre US\$ 1 millón y US\$ 5 millones, mientras que otro 42\,\% reporta pérdidas de entre US\$ 500 mil y US\$ 1 millón a causa de fallas de software y la necesidad de mantenimiento correctivo constante. Esto demuestra que la falta de herramientas automatizadas y de una trazabilidad centralizada de incidencias en las empresas locales no solo provoca retrasos operativos, sino que se convierte en un riesgo financiero latente que compromete la continuidad del negocio.
 
-\subsection{Problema Internacional}
+\subsection{Problemática Internacional}
 
 A nivel global, la gestión de servicios de tecnología de la información (ITSM) enfrenta desafíos análogos vinculados con la madurez operativa y la automatización de procesos. Según estudios desarrollados por el Service Desk Institute (2024), las mesas de ayuda internacionales priorizan la eliminación paulatina del trabajo manual mediante la incorporación de flujos de trabajo automatizados para la recepción, clasificación, asignación y seguimiento de requerimientos. La dependencia de canales de atención informales es catalogada a nivel internacional como uno de los factores de mayor riesgo para la continuidad del negocio, ya que incrementa la insatisfacción del cliente y genera cuellos de botella en el soporte de primer y segundo nivel (Gartner, 2025).
 
@@ -102,7 +102,7 @@ Desarrollar e implementar un Sistema Web Help Desk Centralizado para la gestión
  \item Construir un módulo de métricas y tableros de control (KPIs), para evaluar el Tiempo Medio de Resolución (MTTR), medir los tiempos de respuesta y monitorear la satisfacción del cliente.
 \end{itemize}
 
-\section{Antecedentes del Proyecto de Innovación / Mejora / Creatividad (investigación realizada)}
+\section{Antecedentes del Proyecto de Innovación / Mejora / Creatividad}
 
 \subsection{Antecedentes Nacionales}
 
@@ -341,83 +341,166 @@ Esta articulación teórica permite que la lógica de negocio central conserve l
 
 \vspace{0.6em}
 
-La gestión de activos de TI (ITAM) abarca el registro, control y seguimiento del ciclo de vida de hardware y software desde su incorporación hasta su baja o reemplazo. En soporte técnico para empresas clientes externas, un inventario centralizado permite mantener un expediente técnico por activo, sede y trabajador, registrando componentes, licencias, mantenimientos y cambios efectuados. Esta trazabilidad garantiza que cada activo cuente con un historial auditable, evitando la pérdida de información y los diagnósticos repetitivos (Chávez Cotera, 2022; Vargas Calapucha y Romero Licuy, 2026). Recalde Manrique (2022) respalda este enfoque al implementar un sistema de gestión de activos de TI bajo ITIL 4, gestionando el ciclo de vida del activo (planificar, adquirir, asignar, mantener, retirar), hardware y software, licencias y reportes, mediante un prototipo web con Vue.js, Spring y MySQL, validado al 100\% por expertos y usuarios. Esta gestión aborda directamente la causa CA1 del diagnóstico operativo (búsqueda manual en archivos Excel).
+En soporte técnico para empresas clientes externas, un inventario centralizado permite mantener un expediente técnico por activo, sede y trabajador, registrando componentes, licencias, mantenimientos y cambios efectuados. Esta trazabilidad garantiza que cada activo cuente con un historial auditable, evitando la pérdida de información y los diagnósticos repetitivos (Chávez Cotera, 2022; Vargas Calapucha y Romero Licuy, 2026). Recalde Manrique (2022) respalda este enfoque al implementar un sistema de gestión de activos de TI bajo ITIL 4, gestionando el ciclo de vida del activo (planificar, adquirir, asignar, mantener, retirar), hardware y software, licencias y reportes, mediante un prototipo web con Vue.js, Spring y MySQL, validado al 100\% por expertos y usuarios. Esta gestión aborda directamente la causa CA1 del diagnóstico operativo (búsqueda manual en archivos Excel).
 
 \subsection{Conceptos y Términos utilizados}
 
+\subsubsection{Gestión de servicios, SLA y control de activos TI}
+{\textit{Nota.}} Los términos de este apartado corresponden a las prácticas de gestión de servicios de TI, acuerdos de nivel de servicio, métricas de desempeño y administración de activos informáticos aplicadas al modelo de atención a empresas clientes de J\&P Periféricos S.A.C.
 \begin{description}[font=\bfseries, style=nextline, itemsep=0.8em]
  \item[Ticket]
- Registro digital estructurado que documenta el ciclo de vida de un requerimiento de servicio o incidencia técnica dentro del sistema.
-
- \item[API REST]
- Interfaz de programación basada en HTTP que permite el intercambio de datos en formato JSON entre cliente y servidor.
-
- \item[NestJS]
- Framework progresivo de Node.js basado en TypeScript que organiza aplicaciones mediante módulos, inyección de dependencias y separación de responsabilidades.
-
- \item[Vite.js]
- Herramienta de desarrollo y empaquetado web orientada a la construcción rápida de interfaces de usuario modernas.
-
- \item[MySQL]
- Sistema de gestión de bases de datos relacional utilizado para almacenar información transaccional y estructurada del negocio.
-
- \item[MongoDB]
- Base de datos NoSQL orientada a documentos JSON/BSON empleada para persistir historiales de chat y registros flexibles.
-
- \item[Redis]
- Almacén de datos en memoria utilizado para caché y mensajería asíncrona mediante el patrón Publicador/Suscriptor (Pub/Sub).
-
- \item[WebSockets]
- Protocolo de comunicación bidireccional y persistente sobre TCP para transmitir eventos en tiempo real.
-
- \item[JWT (JSON Web Token)]
- Formato estándar basado en JSON para transmitir de forma segura información de autenticación y autorización.
-
- \item[RBAC (Role-Based Access Control)]
- Modelo de control de acceso basado en roles que restringe las operaciones y recursos permitidos según el perfil y alcance jerárquico del usuario.
-
- \item[ORM (Object-Relational Mapping)]
- Técnica de mapeo entre modelos relacionales y objetos en código, aplicada en este proyecto mediante Prisma ORM.
-
- \item[ACID (Atomicity, Consistency, Isolation, Durability)]
- Conjunto de propiedades que garantizan la confiabilidad e integridad de las transacciones en bases de datos relacionales frente a fallos o concurrencia.
-
- \item[Pub/Sub (Publicador/Suscriptor)]
- Patrón de mensajería asíncrona en el que los emisores publican eventos a canales sin acoplarse directamente a los receptores suscritos.
+ Registro digital estructurado que formaliza y documenta el ciclo de vida de una incidencia o requerimiento de soporte técnico desde su apertura y asignación hasta su resolución o cierre, con trazabilidad de estados y código PIN único.
 
  \item[SPOC (Single Point of Contact)]
- Punto único de contacto centralizado donde los usuarios y clientes canalizan sus solicitudes, incidencias y consultas de soporte técnico.
+ Punto único de contacto centralizado a través del cual los clientes, sucursales y trabajadores canalizan sus solicitudes de soporte técnico, evitando la dispersión en llamadas o mensajería informal.
 
  \item[In-situ]
- Modalidad de atención o intervención técnica realizada de forma presencial en las instalaciones o sedes del cliente.
-
- \item[KPI (Key Performance Indicator)]
- Indicador cuantitativo utilizado para medir el desempeño del servicio de soporte (como MTTA, MTTR, FCR y CSAT).
+ Modalidad de atención o intervención técnica ejecutada de forma presencial en las instalaciones o sedes de la empresa cliente cuando la naturaleza del fallo o del hardware lo requiere.
 
  \item[SLA (Service Level Agreement)]
- Acuerdo de Nivel de Servicio que establece tiempos máximos de atención/resolución y condiciones de cobertura.
+ Acuerdo de Nivel de Servicio que establece los parámetros formales pactados con el cliente, tales como vigencia del plan, cobertura de activos, prioridades y tiempos máximos de respuesta o resolución.
 
  \item[ITSM (IT Service Management)]
- Conjunto de prácticas y capacidades organizacionales orientadas a planificar, entregar, operar y mejorar continuamente los servicios de TI.
+ Conjunto de prácticas y capacidades organizacionales orientadas a planificar, entregar, operar y mejorar continuamente los servicios de tecnología de la información alineados con las necesidades del negocio.
 
  \item[ITIL v4]
- Marco de referencia de buenas prácticas para la Gestión de Servicios de Tecnologías de la Información (ITSM).
+ Marco de referencia de buenas prácticas para la Gestión de Servicios de Tecnologías de la Información (ITSM) que organiza los procesos de soporte, incidentes, problemas, cambios y niveles de servicio bajo un enfoque colaborativo y orientado al valor.
 
  \item[ITAM (IT Asset Management)]
- Conjunto de prácticas para administrar, controlar y trazar el ciclo de vida de los activos de hardware, software y licencias.
+ Conjunto de prácticas estructuradas para identificar, registrar, controlar, trazar y administrar el ciclo de vida de los activos de hardware, software y licenciamiento de una organización o cliente.
+
+ \item[KPI (Key Performance Indicator)]
+ Indicador cuantitativo utilizado para monitorear y evaluar de manera objetiva el desempeño operativo del área de soporte técnico y la calidad del servicio prestado.
 
  \item[MTTA (Mean Time to Acknowledge)]
- Tiempo promedio transcurrido desde el registro de un ticket hasta su aceptación o asignación por soporte.
+ Tiempo promedio transcurrido desde el registro de un ticket hasta su aceptación, toma o asignación formal por parte del equipo de soporte.
 
  \item[MTTR (Mean Time to Resolve)]
  Tiempo promedio transcurrido desde la apertura de un ticket hasta su resolución efectiva.
 
  \item[FCR (First Contact Resolution)]
- Porcentaje de incidencias resueltas durante el primer contacto sin requerir escalamiento.
+ Porcentaje o proporción de incidencias y solicitudes resueltas durante el primer contacto o nivel de atención sin requerir escalamientos sucesivos.
 
  \item[CSAT (Customer Satisfaction)]
- Indicador de satisfacción del usuario o cliente respecto a la atención recibida.
+ Indicador que mide el nivel de satisfacción del usuario o empresa cliente respecto a la oportunidad, comunicación y calidad de la atención recibida.
+
+ \item[Incidente]
+ Interrupción no planificada o reducción en la calidad de un servicio de TI que afecta la operatividad del usuario o sucursal y requiere una restauración rápida de la disponibilidad.
+
+ \item[Requerimiento de servicio]
+ Solicitud formal presentada por un usuario o cliente para recibir asistencia técnica, información, acceso o mantenimiento programado sin que exista una falla previa.
+
+ \item[Escalamiento]
+ Procedimiento estructurado mediante el cual un ticket que supera el alcance del primer nivel de atención remota es derivado a un especialista o a soporte presencial (in-situ) con registro de antecedentes.
+
+ \item[Trazabilidad]
+ Capacidad de reconstruir y auditar de forma cronológica todo el historial de estados, intervenciones, responsables y cambios ocurridos sobre un ticket o un activo informático.
+
+ \item[Hoja de vida de activo TI]
+ Expediente técnico digital centralizado que consolida las especificaciones, ubicación organizacional (empresa, sucursal, área, trabajador), componentes instalados, licencias e historial de mantenimientos de un equipo.
+
+ \item[Licenciamiento de software]
+ Control formal de las autorizaciones de uso, claves maestras, vigencia y asignación por equipo del software corporativo para garantizar el cumplimiento legal y optimizar recursos.
+ \end{description}
+
+
+\subsubsection{Arquitectura, persistencia, concurrencia y tiempo real}
+{\textit{Nota.}} Los términos de este apartado corresponden a los conceptos técnicos vinculados al diseño arquitectónico, la persistencia y manipulación de datos, el control de concurrencia, la comunicación en tiempo real y el registro de auditoría.
+ \begin{description}[font=\bfseries, style=nextline, itemsep=0.8em]
+
+ \item[DTO (Data Transfer Object)]
+ Objeto de transferencia de datos utilizado para estructurar, tipar y validar la información que viaja entre el cliente, los controladores, los casos de uso y las respuestas de la API, evitando exponer directamente las entidades de base de datos.
+
+ \item[JSON (JavaScript Object Notation)]
+ Formato ligero de intercambio de datos basado en pares clave-valor y estructuras legibles, empleado en las peticiones y respuestas de la API REST, cargas útiles de eventos y serialización de información entre el frontend y el backend.
+
+ \item[API REST]
+ Interfaz de programación basada en HTTP que permite el intercambio estructurado de datos (habitualmente en formato JSON) entre aplicaciones cliente y servidor mediante recursos y operaciones estándar.
 
  \item[Multi-tenant (multinquilino)]
- Modelo de arquitectura en el que una instancia compartida atiende a múltiples organizaciones clientes manteniendo el aislamiento lógico de sus datos.
+ Modelo de arquitectura en el que una instancia compartida de aplicación y base de datos atiende a múltiples organizaciones clientes manteniendo el aislamiento lógico de la información de cada una.
+
+ \item[ORM (Object-Relational Mapping)]
+ Técnica de mapeo entre modelos de datos relacionales y objetos en el código de aplicación, implementada en el proyecto mediante Prisma ORM para gestionar consultas, relaciones y migraciones.
+
+ \item[ACID (Atomicity, Consistency, Isolation, Durability)]
+ Conjunto de propiedades que garantizan la confiabilidad, integridad y consistencia de las transacciones en bases de datos frente a fallos o accesos concurrentes.
+
+ \item[MySQL]
+ Sistema de gestión de bases de datos relacional utilizado para persistir entidades estructuradas y operaciones transaccionales del dominio (clientes, sucursales, planes, SLA, activos, citas y tickets).
+
+ \item[MongoDB]
+ Base de datos NoSQL orientada a documentos empleada para almacenar de forma flexible historiales de conversación, trazas de interacción o registros asociados a la atención.
+
+ \item[Redis]
+ Almacén de datos en memoria de alta velocidad utilizado para caché, estados transitorios y mensajería asíncrona mediante el patrón Publicador/Suscriptor (Pub/Sub).
+
+ \item[Pub/Sub (Publicador/Suscriptor)]
+ Patrón de mensajería asíncrona en el que los emisores publican eventos en canales específicos y los suscriptores los reciben sin acoplamiento directo entre ambos.
+
+ \item[WebSockets]
+ Protocolo de comunicación bidireccional y persistente sobre TCP que permite intercambiar mensajes, notificaciones y actualizaciones de estado en tiempo real entre el cliente y el servidor.
+
+ \item[CRUD (Create, Read, Update, Delete)]
+ Conjunto de las cuatro operaciones básicas de manipulación de datos persistentes:crear, leer/consultar, actualizar y eliminar, aplicadas a los registros del sistema según los permisos de cada rol.
+
+ \item[Log de auditoría (Audit Log)]
+ Registro cronológico e inmutable de eventos clave del sistema (como cambios de estado, asignaciones o derivaciones) que guarda usuario, marca de tiempo y detalle del cambio para control y trazabilidad.
+
+ \item[Escalabilidad]
+ Capacidad de un sistema para absorber mayor carga de trabajo, volumen de datos o concurrencia manteniendo un buen rendimiento mediante escalamiento vertical, horizontal o modularización.
+
+ \item[Disponibilidad]
+ Proporción de tiempo en que un sistema o servicio permanece operativo y accesible en un período dado, diferenciando mantenimientos planificados y condiciones de prueba o contingencia.
+
+ \item[Arquitectura Hexagonal (Puertos y Adaptadores)]
+ Patrón de diseño de software implementado en el backend que aísla la lógica de negocio y el dominio de las tecnologías externas (bases de datos, interfaces o servicios), comunicándose mediante contratos (puertos) e implementaciones desacopladas (adaptadores).
+
+ \item[Arquitectura Multinivel]
+ Estructura jerárquica de datos que organiza las entidades operativas en niveles dependientes (empresa cliente, sucursales o sedes, áreas internas y trabajadores) para delimitar el alcance de activos, atenciones y permisos.
+
+ \item[Control de concurrencia (Soft Lock)]
+ Mecanismo de bloqueo temporal a nivel de aplicación que reserva de forma transitoria un recurso (como una franja horaria de visita in-situ) durante un proceso de asignación, evitando colisiones o reservas duplicadas entre usuarios simultáneos.
+\end{description}
+
+
+\subsubsection{Seguridad, entornos de desarrollo y herramientas tecnológicas}
+{\textit{Nota.}} Este apartado reúne los mecanismos de autenticación y control de accesos, así como los frameworks y herramientas de construcción web adoptados en la implementación del sistema.
+ \begin{description}[font=\bfseries, style=nextline, itemsep=0.8em]
+ \item[Framework]
+ Conjunto estructurado de librerías, convenciones, patrones y herramientas base que proporciona una arquitectura predefinida para acelerar y estandarizar el desarrollo de software.
+
+ \item[JWT (JSON Web Token)]
+ Estándar compacto y seguro basado en JSON utilizado para transmitir información verificable de autenticación y sesión entre el cliente y el servidor.
+
+ \item[RBAC (Role-Based Access Control)]
+ Modelo de control de acceso basado en roles que restringe las acciones y recursos disponibles según el perfil y alcance jerárquico del usuario autenticado.
+
+ \item[NestJS]
+ Framework progresivo para Node.js basado en TypeScript que organiza el backend mediante módulos, inyección de dependencias y separación de responsabilidades.
+
+ \item[Vite.js]
+ Herramienta moderna de desarrollo y empaquetado frontend orientada a compilar y servir aplicaciones web de forma ágil.
+
+ \item[Bcrypt]
+ Función de hash criptográfico adaptativa utilizada para cifrar y almacenar de forma segura las contraseñas de los usuarios mediante el uso de salt, protegiendo las credenciales frente a ataques de fuerza bruta.
+
+ \item[TypeScript]
+ Lenguaje de programación fuertemente tipado que extiende JavaScript, empleado tanto en el backend como en el frontend para detectar errores en tiempo de compilación y mejorar la mantenibilidad del código.
+
+ \item[React]
+ Biblioteca de JavaScript orientada a la construcción de interfaces de usuario interactivas basadas en componentes reutilizables y estado reactivo.
+
+ \item[Prisma ORM]
+ Mapeador objeto-relacional de código abierto utilizado en el backend para definir el esquema de datos, gestionar migraciones y ejecutar consultas tipadas de forma segura sobre MySQL.
+
+ \item[Swagger (OpenAPI)]
+ Herramienta de especificación y documentación interactiva de APIs REST que permite visualizar, validar y probar los endpoints, parámetros y respuestas HTTP del sistema.
+
+ \item[Docker]
+ Plataforma de virtualización ligera basada en contenedores utilizada para empaquetar, aislar y desplegar de forma consistente los servicios del sistema y sus bases de datos.
+
+ \item[BPMN (Business Process Model and Notation)]
+ Notación gráfica estandarizada empleada para modelar y analizar los flujos operativos del negocio antes y después de la implementación del sistema mediante carriles (swimlanes) por rol.
+
 \end{description}

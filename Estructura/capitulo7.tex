@@ -6,7 +6,7 @@
 
 Con el fin de evaluar el comportamiento del backend del Sistema Web Help Desk Centralizado bajo condiciones de concurrencia controlada, se ejecutó una prueba de estrés mediante la herramienta \textit{k6} en un contenedor Docker aislado, conectado al servicio en ejecución local en el puerto 3000, junto con los componentes de apoyo (MongoDB en el puerto 27017 y Redis en el puerto 6379) y la base de datos de pruebas desplegados mediante Docker Compose. El script de carga se mantuvo separado del código fuente principal para no alterar la lógica operativa de la aplicación.
 
-El escenario autenticó sesiones correspondientes a un perfil administrador y a un perfil de trabajador (cliente trabajador), operando sobre registros de prueba definidos para un equipo, una sucursal y un técnico, con la creación de tickets y la verificación de bloqueos de agenda y citas habilitadas. El resumen de cada corrida se exportó en formato JSON para su posterior análisis y se limpiaron los registros de prueba generados en la base de datos al finalizar el proceso. Los parámetros de configuración del escenario se detallan en la Tabla 7.1.
+El escenario autenticó sesiones correspondientes a un perfil administrador y a un perfil de trabajador (cliente trabajador), operando sobre registros de prueba definidos para un equipo, una sucursal y un técnico, con la creación de tickets y la verificación de bloqueos de agenda y citas habilitadas. El resumen de cada corrida se exportó en formato JSON para su posterior análisis y se limpiaron los registros de prueba generados en la base de datos al finalizar el proceso. Los parámetros de configuración del escenario se detallan en la Tabla 43.
 
 \begin{table}[htbp]
 \centering
@@ -29,7 +29,7 @@ Etapa 4: descenso y cierre & Reducción de carga en 15 s, con margen de cierre g
 \raggedright\footnotesize{\textit{Nota.} Elaboración propia a partir de la configuración de las corridas escalonadas ejecutadas en el entorno local de pruebas.}
 \end{table}
 
-Se ejecutaron dos corridas escalonadas con el mismo esquema temporal (aproximadamente 1 min 45 s) y distinto pico de concurrencia máxima (25 VUs y 75 VUs). Los indicadores empíricos obtenidos en ambas ejecuciones se sintetizan en la Tabla 7.2.
+Se ejecutaron dos corridas escalonadas con el mismo esquema temporal (aproximadamente 1 min 45 s) y distinto pico de concurrencia máxima (25 VUs y 75 VUs). Los indicadores empíricos obtenidos en ambas ejecuciones se sintetizan en la Tabla 44.
 
 \begin{table}[htbp]
 \centering
