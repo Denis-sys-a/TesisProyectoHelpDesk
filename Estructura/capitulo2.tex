@@ -393,28 +393,28 @@ Los términos de este apartado corresponden a los conceptos técnicos vinculados
  \begin{description}[font=\bfseries, style=nextline, itemsep=0.8em]
 
  \item[DTO (Data Transfer Object)]
- Objeto de transferencia de datos utilizado para estructurar, tipar y validar la información que viaja entre el cliente, los controladores, los casos de uso y las respuestas de la API, evitando exponer directamente las entidades de base de datos (Manda et al., 2026).
+ Objeto serializable que transporta datos entre procesos con el fin de reducir el número de llamadas al interactuar con una interfaz remota (Fowler, 2002).
 
  \item[JSON (JavaScript Object Notation)]
- Formato ligero de intercambio de datos basado en pares clave-valor y estructuras legibles, empleado en las peticiones y respuestas de la API REST, cargas útiles de eventos y serialización de información entre el frontend y el backend (Manda et al., 2026).
+ Formato ligero, textual e independiente del lenguaje para el intercambio de datos, basado en pares clave-valor y estructuras legibles, empleado en las peticiones y respuestas de la API REST, cargas útiles de eventos y serialización de información entre el frontend y el backend (Bray, 2017).
 
  \item[API REST]
- Interfaz de programación basada en HTTP que permite el intercambio estructurado de datos (habitualmente en formato JSON) entre aplicaciones cliente y servidor mediante recursos y operaciones estándar (Manda et al., 2026; Salgado Arteaga y Astudillo León, 2012).
+ Estilo arquitectónico para sistemas distribuidos de hipermedia que, aplicado sobre HTTP, da lugar a interfaces de programación (API REST) que intercambian representaciones de recursos mediante operaciones estándar y datos habitualmente en formato JSON (Fielding, 2000).
 
  \item[Multi-tenant (multinquilino)]
  Modelo de arquitectura en el que una instancia compartida de aplicación y base de datos atiende a múltiples organizaciones clientes manteniendo el aislamiento lógico de la información de cada una (IBM, s. f.; Niemelä, 2023; Faustino, 2026).
 
  \item[ORM (Object-Relational Mapping)]
- Técnica de mapeo entre modelos de datos relacionales y objetos en el código de aplicación, implementada en el proyecto mediante Prisma ORM para gestionar consultas, relaciones y migraciones (Chávez Cotera, 2022; Vargas Calapucha y Romero Licuy, 2026).
+ Técnica de mapeo entre modelos de datos relacionales y objetos en el código de aplicación, implementada en el proyecto mediante Prisma ORM para gestionar consultas, relaciones y migraciones (Chávez Cotera, 2022; Prisma Data, 2026; Vargas Calapucha y Romero Licuy, 2026).
 
  \item[ACID (Atomicity, Consistency, Isolation, Durability)]
  Conjunto de propiedades que garantizan la confiabilidad, integridad y consistencia de las transacciones en bases de datos frente a fallos o accesos concurrentes (Arduino y Alfonzo, 2018).
 
  \item[MySQL]
- Sistema de gestión de bases de datos relacional utilizado para persistir entidades estructuradas y operaciones transaccionales del dominio, tales como clientes, sucursales, planes, SLA, activos, citas y tickets (Chávez Cotera, 2022; Vargas Calapucha y Romero Licuy, 2026).
+ Sistema de gestión de bases de datos relacional utilizado para persistir entidades estructuradas y operaciones transaccionales del dominio, tales como clientes, sucursales, planes, SLA, activos, citas y tickets (Chávez Cotera, 2022; Oracle, 2026; Vargas Calapucha y Romero Licuy, 2026).
 
  \item[MongoDB]
- Base de datos NoSQL orientada a documentos empleada para almacenar de forma flexible historiales de conversación, trazas de interacción o registros asociados a la atención (Gourko, 2024).
+ Base de datos NoSQL orientada a documentos empleada para almacenar de forma flexible historiales de conversación, trazas de interacción o registros asociados a la atención (Gourko, 2024; MongoDB, s. f.).
 
  \item[Redis]
  Almacén de datos en memoria de alta velocidad utilizado para caché, estados transitorios y mensajería asíncrona mediante el patrón Publicador/Suscriptor o \textit{Pub/Sub} (Gourko, 2024).
@@ -426,10 +426,10 @@ Los términos de este apartado corresponden a los conceptos técnicos vinculados
  Protocolo de comunicación bidireccional y persistente sobre TCP que permite intercambiar mensajes, notificaciones y actualizaciones de estado en tiempo real entre el cliente y el servidor (Gourko, 2024).
 
  \item[CRUD (Create, Read, Update, Delete)]
- Conjunto de las cuatro operaciones básicas de manipulación de datos persistentes:crear, leer/consultar, actualizar y eliminar, aplicadas a los registros del sistema según los permisos de cada rol (Manda et al., 2026; Salgado Arteaga y Astudillo León, 2012).
+ Conjunto de las cuatro operaciones básicas de manipulación de datos persistentes: crear, leer/consultar, actualizar y eliminar, aplicadas a los registros del sistema según los permisos de cada rol (MDN Web Docs, 2025).
 
  \item[Log de auditoría (Audit Log)]
- Registro cronológico e inmutable de eventos clave del sistema (como cambios de estado, asignaciones o derivaciones) que guarda usuario, marca de tiempo y detalle del cambio para control y trazabilidad (Manda et al., 2026; Figueroa Pozo, 2023).
+ Registro cronológico de los eventos ocurridos en los sistemas y redes (como cambios de estado, asignaciones o derivaciones), que conserva usuario, marca de tiempo y detalle del cambio para permitir su revisión, control y trazabilidad (Kent y Souppaya, 2006; Manda et al., 2026).
 
  \item[Escalabilidad]
  Capacidad de un sistema para absorber mayor carga de trabajo, volumen de datos o concurrencia manteniendo un buen rendimiento mediante escalamiento vertical, horizontal o modularización (Gourko, 2024; Niemelä, 2023).
@@ -438,7 +438,7 @@ Los términos de este apartado corresponden a los conceptos técnicos vinculados
  Proporción de tiempo en que un sistema o servicio permanece operativo y accesible en un período dado, diferenciando mantenimientos planificados y condiciones de prueba o contingencia (AXELOS, 2019; Mbeka y Wausi, 2022).
 
  \item[Arquitectura Hexagonal (Puertos y Adaptadores)]
- Patrón de diseño de software implementado en el backend que aísla la lógica de negocio y el dominio de las tecnologías externas (bases de datos, interfaces o servicios), comunicándose mediante contratos (puertos) e implementaciones desacopladas (adaptadores) (Manda et al., 2026).
+ Patrón de diseño de software implementado en el backend que aísla la lógica de negocio y el dominio de las tecnologías externas (bases de datos, interfaces o servicios), comunicándose mediante contratos (puertos) e implementaciones desacopladas (adaptadores) (Cockburn, 2005).
 
  \item[Arquitectura Multinivel]
  Estructura jerárquica de datos que organiza las entidades operativas en niveles dependientes (empresa cliente, sucursales o sedes, áreas internas y trabajadores) para delimitar el alcance de activos, atenciones y permisos (IBM, s. f.; Faustino, 2026).
@@ -452,39 +452,39 @@ Los términos de este apartado corresponden a los conceptos técnicos vinculados
 Este apartado reúne los mecanismos de autenticación y control de accesos, así como los frameworks y herramientas de construcción web adoptados en la implementación del sistema.
  \begin{description}[font=\bfseries, style=nextline, itemsep=0.8em]
  \item[Framework]
- Estructura base o conjunto de herramientas, convenciones y arquitecturas reutilizables que facilita el desarrollo ordenado y escalable de aplicaciones de software (Mozilla, s. f.).
+ Conjunto de herramientas, librerías y convenciones con una arquitectura predefinida que facilita escribir, mantener y escalar aplicaciones web (MDN Web Docs, 2026).
 
  \item[JWT (JSON Web Token)]
- Estándar compacto y seguro basado en JSON utilizado para transmitir información verificable de autenticación y sesión entre el cliente y el servidor (Jones et al., 2015)
+ Estándar compacto y apto para URLs que representa de forma verificable las declaraciones de autenticación y sesión transmitidas entre dos partes (Jones et al., 2015).
 
  \item[RBAC (Role-Based Access Control)]
  Modelo de control de acceso basado en roles en el que los permisos se asocian a roles organizacionales y los usuarios reciben dichos roles según sus funciones y responsabilidades. (Ferraiolo et al., 2001).
 
  \item[NestJS]
- Framework progresivo de Node.js construido con TypeScript que organiza aplicaciones del lado del servidor mediante una arquitectura modular y escalable (NestJS, s. f.).
+ Framework progresivo para Node.js basado en TypeScript que organiza el backend mediante módulos, inyección de dependencias y separación de responsabilidades (NestJS, s. f.).
 
- \item[Vite]
- Herramienta moderna de desarrollo y empaquetado frontend orientada a compilar y servir aplicaciones web de forma ágil (Vite, s. f.).
+ \item[Vite.js]
+ Herramienta de desarrollo y empaquetado para proyectos web modernos que ofrece un servidor de desarrollo ágil y compila los recursos estáticos optimizados para producción (Vite, s. f.).
 
  \item[Bcrypt]
- Función de hash criptográfico adaptativa utilizada para cifrar y almacenar de forma segura las contraseñas de los usuarios mediante el uso de salt, protegiendo las credenciales frente a ataques de fuerza bruta (Manda et al., 2026).
+ Función de derivación de claves (hash) adaptativa basada en el cifrado Blowfish, utilizada para almacenar contraseñas de forma segura mediante salt y encarecer los ataques de fuerza bruta (Provos y Mazières, 1999).
 
  \item[TypeScript]
- Lenguaje de programación fuertemente tipado que extiende JavaScript, empleado tanto en el backend como en el frontend para detectar errores en tiempo de compilación y mejorar la mantenibilidad del código (Manda et al., 2026).
+ Lenguaje de programación que extiende JavaScript añadiendo tipado estático opcional, empleado tanto en el backend como en el frontend para detectar errores en tiempo de compilación y mejorar la mantenibilidad del código (Microsoft, s. f.).
 
  \item[React]
- Biblioteca de JavaScript orientada a la construcción de interfaces de usuario interactivas basadas en componentes reutilizables y estado reactivo (Salgado Arteaga y Astudillo León, 2012; Manda et al., 2026).
+ Biblioteca de JavaScript orientada a la construcción de interfaces de usuario interactivas basadas en componentes reutilizables y estado reactivo (Meta Open Source, s. f.).
 
  \item[Prisma ORM]
- Mapeador objeto-relacional de código abierto utilizado en el backend para definir el esquema de datos, gestionar migraciones y ejecutar consultas tipadas de forma segura sobre MySQL (Chávez Cotera, 2022; Vargas Calapucha y Romero Licuy, 2026).
+ Mapeador objeto-relacional de código abierto utilizado en el backend para definir el esquema de datos, gestionar migraciones y ejecutar consultas tipadas de forma segura sobre MySQL (Chávez Cotera, 2022; Prisma Data, 2026; Vargas Calapucha y Romero Licuy, 2026).
 
  \item[Swagger (OpenAPI)]
- Herramienta de especificación y documentación interactiva de APIs REST que permite visualizar, validar y probar los endpoints, parámetros y respuestas HTTP del sistema (Manda et al., 2026).
+ Estándar abierto e independiente del lenguaje para describir interfaces de APIs HTTP (OpenAPI Specification), que permite documentar de forma legible por personas y máquinas los endpoints, parámetros y respuestas del sistema y visualizarlos mediante herramientas como Swagger UI (OpenAPI Initiative, 2021).
 
  \item[Docker]
- Plataforma de virtualización ligera basada en contenedores utilizada para empaquetar, aislar y desplegar de forma consistente los servicios del sistema y sus bases de datos (Gourko, 2024).
+ Tecnología de contenedores de código abierto para construir y ejecutar aplicaciones de forma aislada y consistente, utilizada para empaquetar y desplegar los servicios del sistema y sus bases de datos (Docker Inc., 2026).
 
  \item[BPMN (Business Process Model and Notation)]
- Notación gráfica estandarizada empleada para modelar y analizar los flujos operativos del negocio antes y después de la implementación del sistema mediante carriles (swimlanes) por rol (Faustino, 2026; Villón Alcántara y Figueroa Velásquez, 2021).
+ Notación gráfica estandarizada empleada para modelar y analizar los flujos operativos del negocio antes y después de la implementación del sistema mediante carriles (swimlanes) por rol (Object Management Group, 2014).
 
 \end{description}
